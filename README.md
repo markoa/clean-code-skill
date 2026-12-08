@@ -75,14 +75,31 @@ git submodule add https://github.com/markoa/clean-code-skill.git vendor/clean-co
 ln -s ../../vendor/clean-code-skill/skills/clean-code .claude/skills/clean-code
 ```
 
-### Option 4 — Claude plugin (coming soon)
+### Option 4 — Claude Code plugin
 
-A Claude Code plugin distribution is planned so you can install via the plugin
-marketplace. Not available yet — use one of the options above for now.
+Add the repository as a Claude Code plugin marketplace and install the plugin:
+
+```sh
+claude plugin marketplace add markoa/clean-code-skill
+claude plugin install clean-code@clean-code-skill
+```
+
+Useful follow-ups:
+
+```sh
+claude plugin list
+claude plugin marketplace update clean-code-skill
+claude plugin update clean-code@clean-code-skill
+claude plugin uninstall clean-code@clean-code-skill
+```
+
+You can also run the same marketplace and install steps interactively inside a
+Claude Code session with `/plugin`.
 
 ## Verifying it's installed
 
-- Run `npx skills list` and confirm `clean-code` appears for your agent, **or**
+- Run `npx skills list` (or `claude plugin list` if installed as a Claude Code
+  plugin) and confirm `clean-code` appears for your agent, **or**
 - Ask your agent something like *"follow clean code principles and refactor this
   function"* and confirm it applies the standards.
 
