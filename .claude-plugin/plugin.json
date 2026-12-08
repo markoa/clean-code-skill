@@ -1,0 +1,19 @@
+{
+  "name": "clean-code",
+  "version": "1.0.0",
+  "description": "Language-agnostic clean-code engineering standards for writing, refactoring, and reviewing code.",
+  "author": {
+    "name": "Marko Anastasov",
+    "url": "https://markoanastasov.com"
+  },
+  "homepage": "https://github.com/markoa/clean-code-skill",
+  "repository": "https://github.com/markoa/clean-code-skill",
+  "license": "MIT",
+  "keywords": [
+    "clean-code",
+    "refactoring",
+    "tdd",
+    "code-quality",
+    "engineering-standards"
+  ]
+}

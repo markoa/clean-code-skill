@@ -1,0 +1,32 @@
+{
+  "name": "clean-code-skill",
+  "owner": {
+    "name": "Marko Anastasov",
+    "url": "https://markoanastasov.com"
+  },
+  "metadata": {
+    "description": "Portable clean-code engineering standards skill for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "clean-code",
+      "source": "./",
+      "description": "Language-agnostic clean-code engineering standards for writing, refactoring, and reviewing code.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Marko Anastasov",
+        "url": "https://markoanastasov.com"
+      },
+      "homepage": "https://github.com/markoa/clean-code-skill",
+      "repository": "https://github.com/markoa/clean-code-skill",
+      "license": "MIT",
+      "keywords": [
+        "clean-code",
+        "refactoring",
+        "tdd",
+        "code-quality",
+        "engineering-standards"
+      ]
+    }
+  ]
+}
